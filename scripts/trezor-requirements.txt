@@ -35,7 +35,7 @@ pyparsing==3.2.5
 python-daemon==3.1.2
 requests==2.34.2
 SecretStorage==3.5.0
-semver==3.0.4
+semver==3.1.3
 setuptools==80.9.0
 shamir-mnemonic==0.3.0
 six==1.17.0
